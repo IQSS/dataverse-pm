@@ -1,0 +1,224 @@
+# YAML Dataverse Release Issues
+---
+- issue:
+    title: "Release {RELEASE NAME}: Dataverse Release Tracking Issue"
+    body: |
+      ## Overview
+      - Main Dataverse release task tracking issue for release {RELEASE NAME}
+      - This tracking issue lists all sub-issues needed to make a release. Details are found in the [Making Releases](https://guides.dataverse.org/en/latest/developers/making-releases.html#making-releases) guide.  
+      - Task assignments are generally made during the first sprint of the release
+      - Sub-issues are created in the appropriate repos (e.g., dataverse, dataverse-pm, or dataverse.harvard.edu)
+
+      ## Release Timeline
+      - Define Release: YYYY-MM-DD
+      - Start: YYYY-MM-DD
+      - Review Priorities: YYYY-MM-DD
+      - Community PR Last Call: YYYY-MM-DD
+      - Core PR Last Call: YYYY-MM-DD
+      - Code Freeze: YYYY-MM-DD
+      - Curation Team Review: YYYY-MM-DD (allocate 5 full days)
+      - Release Date: YYYY-MM-DD
+
+      ## Release Process
+      - Follow these steps: https://preview.guides.gdcc.io/en/develop/developers/making-releases.html
+    labels: "Release, Dataverse Project, Harvard Dataverse, Size: 50"
+    repository_owner: iqss
+    repository: dataverse-pm
+    issue_type: main_issue
+    milestone: '{MILESTONE}'
+
+- issue:
+    title: "Release {RELEASE NAME}: Update the Container Base Image Version Property (Post-Release)"
+    body: |
+      ## Overview
+      - See [Update the Container Base Image Version Property](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#update-the-container-base-image-version-property)
+      - This should be the first pull request merged into the "develop" branch after the release
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 3"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Announce upcoming release and community last call"
+    body: |
+      ## Overview
+      - Announce upcoming Release {RELEASE NAME} and Community last call date to Google Group, Zulip, and Slack:
+        - [ ] [Google Group]()
+        - [ ] [Zulip]()
+    labels: "Release, Size: 0.5"
+    repository_owner: iqss
+    repository: dataverse-pm
+    milestone: '{MILESTONE}'
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Create release notes"
+    body: |
+      ## Overview
+      - Create Release {RELEASE NAME} release notes
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    labels: "Release, Size: 30"
+    repository_owner: iqss
+    repository: dataverse
+    milestone: '{MILESTONE}'
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Conduct performance testing"
+    body: |
+      ## Overview
+      - Conduct performance testing on {RELEASE NAME} candidate
+      - Record the Performance Test Results in https://docs.google.com/spreadsheets/d/1lwPlifvgu3-X_6xLwq6Zr6sCOervr1mV_InHIWjh5KA/edit?gid=0#gid=0
+      - Analyze and compare the results with the previous version of Dataverse 
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse
+    labels: "Release, Size: 10"
+    milestone: '{MILESTONE}'
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Deploy release candidate to QA"
+    body: |
+      ## Overview
+      - Release {RELEASE NAME}: Deploy release candidate to QA
+      - See: [Deploy Release Candidate to QA](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#deploy-release-candidate-to-qa)
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 10"
+    issue_type: subissue
+
+- issue: 
+    title: "Release {RELEASE NAME}: Deploy release candidate to demo.dataverse.org"
+    body: |
+      ## Overview
+      - Release {RELEASE NAME}: Deploy release candidate to demo.dataverse.org
+      - See: [Deploy Release Candidate to Demo](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#deploy-release-candidate-to-demo)
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 10"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Bump version and toggle base.image.version"
+    body: |
+      ## Overview
+      - Bump version to {RELEASE NAME} and toggle base.image.version
+      - See [Prepare Release Branch](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#prepare-release-branch)
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 3"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Perform release"
+    body: |
+      ## Overview
+      - Perform release
+        - Start at [Prepare Release Branch](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#prepare-release-branch) but you are only responsible for testing and merging. There is or will be a dedicated issue and PR.
+        - End at [Alert Translators About the New Release](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#alert-translators-about-the-new-release) (do this step)
+        - Communication is handled in separate issues
+        - Finally, do this step: [Lift the Code Freeze and Encourage Developers to Update Their Branches](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#lift-the-code-freeze-and-encourage-developers-to-update-their-branches)
+
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 10"
+    issue_type: subissue
+
+- issue: 
+    title: "Release {RELEASE NAME}: Announce release"
+    body: |
+      ## Overview
+      - Announce release to various communications channels
+        - [ ] [Add the Release to the Dataverse Roadmap](https://dataverse.org/roadmap)
+        - [ ] [Announce the Release on the Dataverse Blog](https://dataverse.org/blog)
+        - [ ] [Announce the Release on the Mailing List](https://groups.google.com/g/dataverse-community)
+
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse-pm
+    milestone: '{MILESTONE}'
+    labels: "Release"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Deploy release on demo.dataverse.org"
+    body: |
+      ## Overview
+      - Deploy final release on demo.dataverse.org
+      - See: [Deploy Final Release on Demo](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#deploy-final-release-on-demo) for details
+
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse.harvard.edu
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 3"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Curation and support teams test release candidate"
+    body: |
+      ## Overview
+      - Curation and support teams test the release candidate on qa.dataverse.org
+
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse.harvard.edu
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 30"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Deploy release on dataverse.harvard.edu"
+    body: |
+      ## Overview
+      - Deploy final release on dataverse.harvard.edu
+
+      ## Resources
+      - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
+    repository_owner: iqss
+    repository: dataverse.harvard.edu
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 30"
+    issue_type: subissue
+
+- issue:
+    title: "Release {RELEASE NAME}: Post-release demo and production updates"
+    body: |
+      ## Overview
+      - A number of new features will become available in {RELEASE NAME} that need to be tested on demo.dataverse.org and/or need to be deployed on dataverse.harvard.edu
+      - This issue lists all required post-release updates to demo and production (e.g., installation-level configuration, new metadata blocks)
+      - Size is sum of subissue sizes, initial size set at 30
+
+      ## Updates and Testing Needed
+      ### demo.dataverse.org
+      - [ ] TBA
+
+      ### dataverse.harvard.edu
+      - [ ] TBA
+    repository_owner: iqss
+    repository: dataverse-pm
+    milestone: '{MILESTONE}'
+    labels: "Release, Size: 30"
+    issue_type: subissue
+  
