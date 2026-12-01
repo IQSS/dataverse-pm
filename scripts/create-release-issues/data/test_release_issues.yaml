@@ -1,4 +1,6 @@
 # YAML Test of Dataverse Release Issues
+
+# Update the repository_owner and repository fields with the appropriate local test values before creating issues
 ---
 - issue:
     title: "Release {RELEASE NAME}: Dataverse Release Tracking Issue"
@@ -22,8 +24,8 @@
       ## Release Process
       - Follow these steps: https://preview.guides.gdcc.io/en/develop/developers/making-releases.html
     labels: "Release, Dataverse Project, Harvard Dataverse, Size: 50"
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     issue_type: main_issue
     milestone: '{MILESTONE}'
 
@@ -35,8 +37,8 @@
       - This should be the first pull request merged into the "develop" branch after the release
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 3"
     issue_type: subissue
@@ -49,8 +51,8 @@
         - [ ] [Google Group]()
         - [ ] [Zulip]()
     labels: "Release, Size: 0.5"
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     issue_type: subissue
 
@@ -62,8 +64,8 @@
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
     labels: "Release, Size: 30"
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     issue_type: subissue
 
@@ -76,8 +78,8 @@
       - Analyze and compare the results with the previous version of Dataverse 
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     labels: "Release, Size: 10"
     milestone: '{MILESTONE}'
     issue_type: subissue
@@ -90,8 +92,8 @@
       - See: [Deploy Release Candidate to QA](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#deploy-release-candidate-to-qa)
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 10"
     issue_type: subissue
@@ -104,8 +106,8 @@
       - See: [Deploy Release Candidate to Demo](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#deploy-release-candidate-to-demo)
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 10"
     issue_type: subissue
@@ -118,8 +120,8 @@
       - See [Prepare Release Branch](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html#prepare-release-branch)
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 3"
     issue_type: subissue
@@ -136,8 +138,8 @@
 
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 10"
     issue_type: subissue
@@ -153,8 +155,8 @@
 
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release"
     issue_type: subissue
@@ -168,8 +170,8 @@
 
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 3"
     issue_type: subissue
@@ -182,8 +184,8 @@
 
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 30"
     issue_type: subissue
@@ -196,8 +198,8 @@
 
       ## Resources
       - Dataverse Guides: [Making Releases](https://preview.guides.gdcc.io/en/develop/developers/making-releases.html)
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 30"
     issue_type: subissue
@@ -216,8 +218,8 @@
 
       ### dataverse.harvard.edu
       - [ ] TBA
-    repository_owner: cmbz
-    repository: boyd_test_repo
+    repository_owner: [tba]
+    repository: [tba]
     milestone: '{MILESTONE}'
     labels: "Release, Size: 30"
     issue_type: subissue
